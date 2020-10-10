@@ -342,7 +342,10 @@ if __name__ == "__main__":
                         if pymajor_name_ not in py_deps:
                             py_deps[pymajor_name_] = []
                 if args.legacy or args.legacy_provides:
-                    legacy_name = 'pythonegg({})({})'.format(pyver_major, dist.legacy_normalized_name)
+                    if pyver_major == '2':
+                        legacy_name = 'pythonegg({})'.format(dist.legacy_normalized_name)
+                    else:
+                        legacy_name = 'python{}egg({})'.format(pyver_major, dist.legacy_normalized_name)
                     if legacy_name not in py_deps:
                         py_deps[legacy_name] = []
                 if dist.version:
@@ -395,7 +398,10 @@ if __name__ == "__main__":
                         dep_normalized_name = dep.legacy_normalized_name
 
                     if args.legacy:
-                        name = 'pythonegg({})({})'.format(pyver_major, dep.legacy_normalized_name)
+                        if pyver_major == '2':
+                            name = 'pythonegg({})'.format(dep.legacy_normalized_name)
+                        else:
+                            name = 'python{}egg({})'.format(pyver_major, dep.legacy_normalized_name)
                     else:
                         if args.majorver_only:
                             name = 'python{}dist({})'.format(pyver_major, dep_normalized_name)
