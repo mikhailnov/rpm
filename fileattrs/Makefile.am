@@ -8,6 +8,7 @@ fattrsdir = $(rpmconfigdir)/fileattrs
 fattrs_DATA = \
 	debuginfo.attr desktop.attr elf.attr font.attr metainfo.attr \
 	perl.attr perllib.attr pkgconfig.attr ocaml.attr \
+	python.attr pythondist.attr \
 	script.attr
 
 EXTRA_DIST = $(fattrs_DATA)

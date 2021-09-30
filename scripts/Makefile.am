@@ -8,12 +8,14 @@ CLEANFILES =
 EXTRA_DIST = \
 	brp-compress \
 	brp-strip brp-strip-comment-note \
+	brp-python-bytecompile brp-python-hardlink \
 	brp-strip-static-archive brp-elfperms \
 	brp-remove-la-files \
 	check-files check-prereqs \
 	check-buildroot check-rpaths check-rpaths-worker \
 	find-lang.sh \
 	perl.prov perl.req \
+	pythondistdeps.py \
 	rpmdb_dump rpmdb_load \
 	rpm.daily rpm.log rpm.supp rpm2cpio.sh \
 	tgpg vpkg-provides.sh \
@@ -25,6 +27,7 @@ EXTRA_DIST = \
 rpmconfig_SCRIPTS = \
 	brp-compress \
 	brp-strip brp-strip-comment-note \
+	brp-python-bytecompile \
 	brp-strip-static-archive brp-elfperms \
 	brp-remove-la-files \
 	check-files check-prereqs \
@@ -32,6 +35,7 @@ rpmconfig_SCRIPTS = \
 	find-lang.sh find-requires find-provides \
 	perl.prov perl.req \
 	pkgconfigdeps.sh \
+	pythondistdeps.py \
 	ocamldeps.sh \
 	fontconfig.prov script.req \
 	rpmdb_dump rpmdb_load \
